@@ -1,4 +1,4 @@
-# AWS practitioner
+# AWS 学習メモ
 
 ## 仮想化とは
 
